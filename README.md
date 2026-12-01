@@ -11,5 +11,4 @@
     <details>
   <summary></summary>
       i really like all simon rileys from cod<div></div>
-      i also love talking a lot
     </details>
