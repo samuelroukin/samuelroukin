@@ -10,6 +10,6 @@
   <div align="center">
     <details>
   <summary></summary>
-      i really like all simon rileys from cod<div></div>
+      i really like all simon rileys from cod
       sorry but id prefer if cod fans dni
     </details>
