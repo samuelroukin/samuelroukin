@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img width="200" height="135" alt="image" src="https://github.com/user-attachments/assets/b04274c4-c7a6-4d3e-b115-dbd41cf201f5" />
+<p>roukin of ponytown</p>
 
   
 </div>
