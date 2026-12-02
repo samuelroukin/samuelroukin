@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<p>roukin of ponytown</p>
+![](https://komarev.com/ghpvc/?username=samuelroukin&color=grey&style=plastic&label=roukins)
 
   
 </div>
